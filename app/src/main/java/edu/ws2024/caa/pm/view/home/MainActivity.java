@@ -1,5 +1,9 @@
 package edu.ws2024.caa.pm.view.home;
 
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.graphics.BitmapShader;
+import android.graphics.Shader;
 import android.os.Bundle;
 
 import androidx.activity.EdgeToEdge;
@@ -26,5 +30,11 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        // Load the image as a Bitmap
+        Bitmap bitmap = BitmapFactory.decodeResource(getResources(), R.drawable.basilique);
+        Shader shader = new BitmapShader(bitmap, Shader.TileMode.CLAMP, Shader.TileMode.CLAMP);
+        binding.charO.getPaint().setShader(shader);
+        binding.charO.setText("O");
     }
 }

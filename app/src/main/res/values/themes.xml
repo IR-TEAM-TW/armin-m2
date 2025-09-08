@@ -3,7 +3,10 @@
     <style name="Base.Theme.Armin_Module_C_PM" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:fontFamily">@font/din_condensed_bold</item>
     </style>
 
-    <style name="Theme.Armin_Module_C_PM" parent="Base.Theme.Armin_Module_C_PM" />
+    <style name="Theme.Armin_Module_C_PM" parent="Base.Theme.Armin_Module_C_PM">
+        <item name="android:forceDarkAllowed" tools:targetApi="29">false</item>
+    </style>
 </resources>
